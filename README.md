@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+I am mzww, a coder who lives in Japan.
+
+Currently, I'm working on Fedibelt, a library for Fediverse social media.
+
 <!--
 **mzww-omz/mzww-omz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
